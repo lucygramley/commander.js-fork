@@ -1,5 +1,6 @@
 {
   "name": "commander",
+  "packageManager": "npm@10.9.4",
   "version": "14.0.0",
   "description": "the complete solution for node.js command-line programs",
   "keywords": [
